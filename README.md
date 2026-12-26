@@ -1,12 +1,14 @@
 # Hi, I'm Abinesh 👋
 
-Student learning web development and building small projects.
+Student building automation workflows and AI-powered content systems.
 
 ## Skills
 
+- Automation
+- AI Tools
 - HTML
-- CSS
-- JavaScript (learning)
+- JavaScript
+
 
 
 
